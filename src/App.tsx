@@ -1,5 +1,5 @@
 import { useState } from "react"
-import { Sparkles, Clock, Mic } from "lucide-react"
+import { Sparkles, Mic2 } from "lucide-react"
 import { Button } from "./components/ui/button"
 import { Input } from "./components/ui/input"
 import { Label } from "./components/ui/label"
@@ -66,13 +66,13 @@ function FormattedOutput({ data }: { data: WebhookOutput[] }) {
       <div className="flex items-center gap-6 pb-6 border-b border-slate-100">
         {item.duration && (
           <div className="flex items-center gap-2">
-            <span className="text-slate-400"><Clock size={16} /></span>
+            <span className="text-slate-400">⏱</span>
             <span className="text-sm font-medium text-slate-700">Duration: {item.duration}</span>
           </div>
         )}
         {item.tone_used && (
           <div className="flex items-center gap-2">
-            <span className="text-slate-400"><Mic size={16} /></span>
+            <span className="text-slate-400"><Mic2 size={16} /></span>
             <span className="text-sm font-medium text-slate-700">Tone: {item.tone_used}</span>
           </div>
         )}
